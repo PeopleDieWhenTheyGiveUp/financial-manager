@@ -1,0 +1,26 @@
+# Компиляция и сборка
+target/
+bin/
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Файлы данных приложения
+*.dat
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
